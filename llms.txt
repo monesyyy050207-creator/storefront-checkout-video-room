@@ -1,0 +1,19 @@
+# storefront-checkout-video-room
+
+> Python checkout support rooms with tenant-scoped RTC tokens and receipt storage.
+
+## What this repository proves
+
+User outcome: A focused tenant workflow for moving checkout support sessions from an incumbent video stack.
+Use case: checkout support
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: rtc.room.create, rtc.token.issue, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_storefront_room.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
